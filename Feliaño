@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Año, mejor amiga ✨</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0d0d0d;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+      color: #ffffff;
+    }
+    iframe {
+      width: 92%;
+      max-width: 400px;
+      height: 80vh;
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 10px 35px rgba(255, 75, 110, 0.25);
+    }
+    p {
+      margin-top: 14px;
+      font-size: 14px;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <iframe src="https://google.com" allow="autoplay"></iframe>
+  <p>Toca el video para reproducir con sonido 🔊</p>
+</body>
+</html>
